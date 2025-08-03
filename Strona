@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Criss Crown – Beats for Sale</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Inter&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #f2f2f2;
+        }
+        header {
+            text-align: center;
+            padding: 4rem 1rem 2rem 1rem;
+            background: linear-gradient(to bottom right, #1a1a1a, #000000);
+        }
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.1rem;
+            color: #ccc;
+        }
+        section {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        h2 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 0.3rem;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        .player iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+            border-radius: 8px;
+        }
+        .pricing ul {
+            list-style: none;
+            padding: 0;
+        }
+        .pricing li {
+            margin-bottom: 1rem;
+            background-color: #1e1e1e;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+        .contact a {
+            display: block;
+            color: #66ccff;
+            text-decoration: none;
+            margin-bottom: 0.5rem;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Criss Crown</h1>
+    <p>Trap / Drill / Afro Beats – Pro Sound for Artists</p>
+</header>
+
+<section class="player">
+    <h2>🎧 Posłuchaj moich beatów</h2>
+    <iframe src="https://www.beatstars.com/player/?storeId=YOUR_STORE_ID" allow="autoplay"></iframe>
+</section>
+
+<section class="pricing">
+    <h2>💸 Licencje i ceny</h2>
+    <
